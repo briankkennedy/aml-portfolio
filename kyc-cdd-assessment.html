@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KYC/CDD Risk Assessment Walkthrough | Brian Kennedy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site-header">
+    <h1>Brian Kennedy</h1>
+    <p class="role">Compliance &amp; Financial Crimes | AML/BSA Analyst Candidate</p>
+    <nav class="top-nav">
+      <a href="index.html">Home</a>
+      <a href="sar-case-study.html">SAR Case Study</a>
+      <a href="kyc-cdd-assessment.html" class="active">KYC/CDD Assessment</a>
+      <a href="regulatory-research.html">Regulatory Research</a>
+    </nav>
+  </header>
+
+  <div class="disclaimer">
+    <strong>Hypothetical practice exercise</strong>
+    This is a fictional onboarding scenario built to practice risk-based customer due diligence, modeled
+    on the FFIEC's actual CDD framework (source linked at bottom). No real customer or institution is
+    described.
+  </div>
+
+  <h2>Scenario</h2>
+  <p>
+    "Meridian Import Trading LLC" (made up) wants to open a commercial checking account. They import
+    consumer electronics components from three overseas suppliers and resell them to retailers here in
+    the US. One beneficial owner, a US citizen, nothing on the initial watchlist or adverse-media screen.
+    They expect $40,000&ndash;$120,000 a month coming in as wires from the suppliers, and ACH payments
+    going back out to their US retail customers.
+  </p>
+
+  <h2>What I Looked At</h2>
+  <p>FFIEC's framework asks you to weigh the type of customer, how volatile the business is, who actually
+     owns it, geography, and what the account is expected to be used for. Going through each one:</p>
+  <ul class="redflags">
+    <li><strong>Business type:</strong> import/export trade — FFIEC identifies trade finance and import/export
+      businesses as a category warranting closer risk review, given trade-based money laundering
+      typologies (over/under-invoicing, phantom shipments).</li>
+    <li><strong>Geography:</strong> supplier relationships span multiple overseas jurisdictions — each supplier
+      country's own AML regime and risk rating factors into the overall assessment.</li>
+    <li><strong>Transaction volume vs. size of business:</strong> incoming wire volume ($40K&ndash;$120K/month) is
+      plausible for a small import business, but wide month-to-month variance widens the range that
+      "normal" activity needs to be measured against.</li>
+    <li><strong>Beneficial ownership:</strong> single beneficial owner, clean initial screening — this narrows,
+      rather than widens, the risk profile relative to a multi-layered or opaque ownership structure.</li>
+    <li><strong>Cash intensity:</strong> low — activity is wire- and ACH-based, not cash, which removes one of the
+      highest-risk red-flag categories (structuring) from the profile.</li>
+  </ul>
+
+  <h2>Where This Lands</h2>
+  <p>
+    FFIEC gives you three tiers to work with: simplified, standard, and enhanced. This one isn't a shell
+    company, isn't cash-heavy, the ownership is clean and simple, and the business model actually explains
+    the money moving through it. If it stopped there, I'd lean toward the lighter end. But it's also
+    cross-border trade with multiple supplier countries, and that's specifically the profile FFIEC calls
+    out as needing more than a rubber stamp.
+  </p>
+  <p><strong>So: standard due diligence, with the supplier jurisdictions getting closer attention</strong>,
+     not the full enhanced tier. Nothing here has the opacity or cash intensity that would force EDD. But
+     treating this like a simple domestic small business and moving on would be under-calibrated to what
+     the account is actually going to do.</p>
+
+  <h3>What that actually means day to day</h3>
+  <ul class="redflags">
+    <li>Identity verification and beneficial ownership certification at onboarding (standard CDD baseline).</li>
+    <li>Documented understanding of the nature and purpose of the relationship, including expected
+      transaction types, sizes, and counterparties (the three named overseas suppliers and expected
+      US retail customers) recorded at onboarding, to serve as the profile against which future activity
+      is measured.</li>
+    <li>Ongoing monitoring calibrated to the stated profile — transactions outside the $40K&ndash;$120K
+      monthly range, wires from suppliers not on the originally disclosed list, or unexplained shifts
+      toward cash activity would each be a deviation worth reviewing, not a monthly-volume number in
+      isolation.</li>
+    <li>Periodic re-screening of the beneficial owner and the named supplier counterparties against
+      sanctions/watchlists, at a standard (not enhanced) cadence.</li>
+    <li>A documented trigger for escalation to EDD: if actual activity materially diverges from the stated
+      profile (for example, sudden introduction of cash deposits, wires from new unscreened
+      jurisdictions, or invoice/shipment documentation that doesn't match transaction values), the account
+      should be re-assessed rather than left on its initial tier indefinitely.</li>
+  </ul>
+
+  <div class="reflection-box">
+    <strong>My takeaway</strong>
+    <p><em>[This is where I write, in my own words, what building this walkthrough taught me about
+      risk-based due diligence and how I'd apply it on the job — not filled in by anyone else. Draft still
+      in progress.]</em></p>
+  </div>
+
+  <h2>Sources</h2>
+  <ul class="source-list">
+    <li><a href="https://bsaaml.ffiec.gov/manual/AssessingComplianceWithBSARegulatoryRequirements/02" target="_blank" rel="noopener">FFIEC BSA/AML Examination Manual — Customer Due Diligence</a></li>
+  </ul>
+
+  <footer class="site-footer">
+    Brian Kennedy &middot; Blythewood, SC &middot; <a href="mailto:briankkennedy@icloud.com">briankkennedy@icloud.com</a>
+  </footer>
+
+</div>
+</body>
+</html>

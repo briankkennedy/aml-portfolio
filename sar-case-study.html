@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Structuring Red Flags — Mock SAR Case Study | Brian Kennedy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site-header">
+    <h1>Brian Kennedy</h1>
+    <p class="role">Compliance &amp; Financial Crimes | AML/BSA Analyst Candidate</p>
+    <nav class="top-nav">
+      <a href="index.html">Home</a>
+      <a href="sar-case-study.html" class="active">SAR Case Study</a>
+      <a href="kyc-cdd-assessment.html">KYC/CDD Assessment</a>
+      <a href="regulatory-research.html">Regulatory Research</a>
+    </nav>
+  </header>
+
+  <div class="disclaimer">
+    <strong>Hypothetical practice exercise</strong>
+    This is a fictional scenario I constructed to practice AML case analysis and SAR narrative writing,
+    modeled on real structuring/layering typologies published by the FFIEC and FinCEN (sources linked at
+    bottom). No real customer, account, institution, or filed SAR is described here.
+  </div>
+
+  <h2>Scenario</h2>
+  <p>
+    Here's the setup I gave myself. A customer, "J. Rivera" (made up), runs a convenience store and has
+    had a business checking account at a community bank for a little over a year. On file, the expected
+    pattern for that account is $8,000&ndash;$12,000 in cash deposits a month, which tracks fine for a
+    small cash-heavy retail shop.
+  </p>
+  <p>
+    Then, over nine business days, six deposits come in, $8,700 to $9,600 each, always just under the
+    $10,000 mark that triggers a Currency Transaction Report, and spread across three different branches.
+    Add it up and it's $54,900, which is more cash than this account is supposed to see in a month, let
+    alone nine days.
+  </p>
+  <p>
+    Two days after the last deposit, that money mostly leaves again: a $52,000 wire out to a company
+    account in a jurisdiction that gets flagged for elevated money-laundering risk, with "business
+    services" as the entire stated purpose. The branch asked for something to back that up, an invoice,
+    a contract, anything, and got nothing.
+  </p>
+
+  <h2>Red Flags Identified</h2>
+  <p>Mapped against FFIEC BSA/AML Examination Manual, Appendix F (Money Laundering and Terrorist Financing
+     Red Flags) and FinCEN structuring guidance:</p>
+  <ul class="redflags">
+    <li><strong>Structuring:</strong> multiple cash deposits individually below the $10,000 CTR threshold, a classic
+      pattern intended to avoid triggering a Currency Transaction Report.</li>
+    <li><strong>Multi-branch deposit spreading:</strong> using three separate branches within a short window is
+      consistent with deliberately avoiding a single teller or branch noticing the aggregate pattern.</li>
+    <li><strong>Profile deviation:</strong> deposit volume (~$54,900 in 9 days) far exceeds the account's documented
+      expected activity ($8,000&ndash;$12,000/month) — a material, unexplained departure from the customer's
+      known profile.</li>
+    <li><strong>Rapid movement of funds (layering):</strong> funds entered and left the account within days, with no
+      dwell time consistent with ordinary operating cash flow for a retail business.</li>
+    <li><strong>High-risk jurisdiction, undocumented purpose:</strong> the outbound wire went to a jurisdiction with
+      elevated AML risk, with a vague stated purpose and no supporting documentation.</li>
+    <li><strong>Non-responsiveness to due diligence request:</strong> the customer did not provide documentation when
+      asked — itself a red flag under FFIEC guidance, not just a procedural gap.</li>
+  </ul>
+
+  <h2>Analysis</h2>
+  <p>
+    None of this is suspicious in isolation, and that's exactly the trap. Cash businesses deposit cash.
+    International wires happen all the time for perfectly normal reasons. What changes things is that
+    every piece points the same direction at once: deposits sized to duck the CTR line, spread across
+    branches instead of one, a volume that blows past what this account is even supposed to see, and then
+    the money leaves almost immediately for somewhere risky with no paperwork behind it. Read separately,
+    it's a busy month. Read together, it looks like structuring to dodge a CTR filing, followed by
+    layering to get the money out of the account before anyone asks a second question.
+  </p>
+
+  <h2>Mock SAR Narrative</h2>
+  <p>Structured per FinCEN's SAR narrative guidance (the "five W's": Who, What, When, Where, Why, plus
+     method):</p>
+  <table class="narrative">
+    <tr><th>Who</th><td>[Fictional Bank] is filing this report regarding the account activity of J. Rivera
+      (fictional customer), account #XXXXXX1234, a business checking account opened 14 months prior to
+      the activity described, associated with a retail convenience store.</td></tr>
+    <tr><th>What</th><td>Over a 9-business-day period, the customer conducted six cash deposits totaling
+      $54,900, individually ranging from $8,700 to $9,600, each below the $10,000 CTR threshold, across
+      three separate branch locations. Two business days after the final deposit, the customer initiated
+      an outbound international wire transfer of $52,000, stated purpose "business services," with no
+      supporting documentation provided despite a request from branch staff.</td></tr>
+    <tr><th>When</th><td>Deposits occurred across a 9-business-day window; the outbound wire followed two
+      business days after the final deposit.</td></tr>
+    <tr><th>Where</th><td>Deposits were made at three separate branch locations of the filing institution;
+      the outbound wire was directed to an account at a foreign bank in a jurisdiction subject to elevated
+      AML monitoring.</td></tr>
+    <tr><th>Why (typology)</th><td>The deposit pattern, individually below the CTR threshold and
+      deliberately distributed across branches, is consistent with structuring intended to avoid CTR
+      filing. The subsequent rapid, undocumented outbound wire to a high-risk jurisdiction, inconsistent
+      with the customer's stated business purpose and unsupported despite a documentation request, is
+      consistent with layering activity intended to move funds out of the banking system. The deposit
+      volume also substantially exceeds the account's own documented expected activity, a further material
+      deviation from the customer's established profile.</td></tr>
+  </table>
+
+  <div class="reflection-box">
+    <strong>My takeaway</strong>
+    <p><em>[This is where I write, in my own words, what building this case taught me and how I'd apply it
+      on the job — not filled in by anyone else. Draft still in progress.]</em></p>
+  </div>
+
+  <h2>Sources</h2>
+  <ul class="source-list">
+    <li><a href="https://bsaaml.ffiec.gov/docs/manual/10_Appendices/07.pdf" target="_blank" rel="noopener">FFIEC BSA/AML Examination Manual, Appendix F — Money Laundering and Terrorist Financing Red Flags</a></li>
+    <li><a href="https://www.fincen.gov/system/files/shared/sarnarrcompletguidfinal_112003.pdf" target="_blank" rel="noopener">FinCEN — SAR Narrative Completion Guidance</a></li>
+  </ul>
+
+  <footer class="site-footer">
+    Brian Kennedy &middot; Blythewood, SC &middot; <a href="mailto:briankkennedy@icloud.com">briankkennedy@icloud.com</a>
+  </footer>
+
+</div>
+</body>
+</html>
