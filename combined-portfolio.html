@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Brian Kennedy — AML/BSA &amp; Compliance Portfolio</title>
+<style>
+  * { box-sizing: border-box; font-variant-ligatures: none; }
+  body {
+    font-family: 'Liberation Sans', 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif;
+    font-size: 11.5px;
+    line-height: 1.55;
+    color: #1a1f2b;
+    margin: 0;
+    padding: 0;
+  }
+  .page { padding: 30px 40px; }
+  .cover { page-break-after: always; }
+  .section { page-break-before: always; padding: 30px 40px; }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  .role { color: #0b4f6c; font-weight: 600; font-size: 13px; margin: 0 0 6px; }
+  .contact { color: #5a6472; font-size: 11px; margin: 0 0 18px; }
+  h2 {
+    font-size: 15px;
+    color: #0b4f6c;
+    border-bottom: 1.5px solid #0b4f6c;
+    padding-bottom: 3px;
+    margin: 20px 0 8px;
+  }
+  h3 { font-size: 12.5px; margin: 14px 0 6px; }
+  .tag {
+    display: inline-block;
+    background: #eaf2f5;
+    color: #0b4f6c;
+    font-size: 9.5px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin-right: 5px;
+  }
+  .disclaimer {
+    background: #fff8e6;
+    border: 1px solid #e8c766;
+    border-radius: 6px;
+    padding: 10px 14px;
+    font-size: 10.5px;
+    margin: 10px 0 16px;
+  }
+  .disclaimer strong { display: block; margin-bottom: 3px; }
+  table.narrative { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 10.5px; }
+  table.narrative th, table.narrative td {
+    text-align: left; padding: 6px 8px; border: 1px solid #dde1e6; vertical-align: top;
+  }
+  table.narrative th { background: #eaf2f5; width: 13%; white-space: nowrap; }
+  ul.redflags { margin: 6px 0 0; padding-left: 18px; }
+  ul.redflags li { margin-bottom: 4px; }
+  .reflection-box {
+    border: 1.5px dashed #dde1e6;
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin: 14px 0;
+    background: #fafafa;
+    font-size: 10.5px;
+  }
+  .reflection-box strong { color: #0b4f6c; }
+  .source-list { font-size: 9.5px; color: #5a6472; }
+  .toc { margin: 20px 0; }
+  .toc li { margin-bottom: 6px; }
+</style>
+</head>
+<body>
+
+<div class="page cover">
+  <h1>Brian Kennedy</h1>
+  <p class="role">Compliance &amp; Financial Crimes | AML/BSA Analyst Candidate</p>
+  <p class="contact">Blythewood, SC 29016 &nbsp;|&nbsp; briankkennedy@icloud.com &nbsp;|&nbsp; +1 803 397 9317</p>
+  <p class="contact">Full interactive version: briankkennedy.github.io/aml-portfolio</p>
+
+  <p>
+    I spent the last several months doing regulated compliance work I didn't set out to do &mdash;
+    auditing transaction and transfer records under federal oversight at a firearms manufacturer &mdash;
+    and realized partway through that the actual work I liked (catching what doesn't fit, tracing why,
+    knowing when to escalate) is the same work an AML analyst does, just pointed at a different set of
+    regulations. That's the pivot I'm making now, toward AML, BSA, and financial crimes, with an eye on
+    eventually running a compliance program instead of just working inside one. I'm studying for the CAMS
+    exam to back that up with something more than intent.
+  </p>
+  <p>
+    I built the three case studies in this document because I got tired of my resume being the only
+    evidence of how I actually think through a case. Each one takes real regulatory material &mdash;
+    FFIEC's own red-flag guidance, FinCEN's SAR standards, an actual advisory FinCEN published this year
+    &mdash; and works through it the way I'd want to on the job.
+  </p>
+
+  <div class="disclaimer">
+    <strong>Worth saying plainly</strong>
+    None of these are real cases. I built them to practice and to show my work, not to imply I've handled
+    an actual filing at an employer. Sources are cited at the end of each case study.
+  </div>
+
+  <h2>Contents</h2>
+  <ol class="toc">
+    <li>Structuring Red Flags &mdash; Mock SAR Case Study</li>
+    <li>KYC/CDD Risk Assessment Walkthrough</li>
+    <li>Regulatory Research: FinCEN Advisory FIN-2026-A002</li>
+    <li>Resume</li>
+  </ol>
+</div>
+
+<div class="section">
+  <span class="tag">Structuring</span><span class="tag">SAR Narrative</span>
+  <h2>1. Structuring Red Flags &mdash; Mock SAR Case Study</h2>
+
+  <div class="disclaimer">
+    <strong>Hypothetical practice exercise</strong>
+    This is a fictional scenario I constructed to practice AML case analysis and SAR narrative writing,
+    modeled on real structuring/layering typologies published by the FFIEC and FinCEN (sources at end).
+    No real customer, account, institution, or filed SAR is described here.
+  </div>
+
+  <h3>Scenario</h3>
+  <p>
+    Here's the setup I gave myself. A customer, "J. Rivera" (made up), runs a convenience store and has
+    had a business checking account at a community bank for a little over a year. On file, the expected
+    pattern for that account is $8,000&ndash;$12,000 in cash deposits a month, which tracks fine for a
+    small cash-heavy retail shop.
+  </p>
+  <p>
+    Then, over nine business days, six deposits come in, $8,700 to $9,600 each, always just under the
+    $10,000 mark that triggers a Currency Transaction Report, and spread across three different branches.
+    Add it up and it's $54,900, which is more cash than this account is supposed to see in a month, let
+    alone nine days.
+  </p>
+  <p>
+    Two days after the last deposit, that money mostly leaves again: a $52,000 wire out to a company
+    account in a jurisdiction that gets flagged for elevated money-laundering risk, with "business
+    services" as the entire stated purpose. The branch asked for something to back that up, an invoice,
+    a contract, anything, and got nothing.
+  </p>
+
+  <h3>Red Flags Identified</h3>
+  <p>Mapped against FFIEC BSA/AML Examination Manual, Appendix F, and FinCEN structuring guidance:</p>
+  <ul class="redflags">
+    <li><strong>Structuring:</strong> multiple cash deposits individually below the $10,000 CTR threshold.</li>
+    <li><strong>Multi-branch deposit spreading:</strong> three separate branches within a short window, consistent
+      with deliberately avoiding a single teller or branch noticing the aggregate pattern.</li>
+    <li><strong>Profile deviation:</strong> ~$54,900 in 9 days vs. a documented $8,000&ndash;$12,000/month profile.</li>
+    <li><strong>Rapid movement of funds (layering):</strong> funds entered and left within days, no dwell time
+      consistent with ordinary business cash flow.</li>
+    <li><strong>High-risk jurisdiction, undocumented purpose:</strong> outbound wire to an elevated-risk jurisdiction
+      with a vague purpose and no supporting documentation.</li>
+    <li><strong>Non-responsiveness to due diligence request:</strong> no documentation provided when asked.</li>
+  </ul>
+
+  <h3>Analysis</h3>
+  <p>
+    None of this is suspicious in isolation, and that's exactly the trap. Cash businesses deposit cash.
+    International wires happen all the time for perfectly normal reasons. What changes things is that
+    every piece points the same direction at once: deposits sized to duck the CTR line, spread across
+    branches instead of one, a volume that blows past what this account is even supposed to see, and then
+    the money leaves almost immediately for somewhere risky with no paperwork behind it. Read separately,
+    it's a busy month. Read together, it looks like structuring to dodge a CTR filing, followed by
+    layering to get the money out of the account before anyone asks a second question.
+  </p>
+
+  <h3>Mock SAR Narrative</h3>
+  <p>Structured per FinCEN's SAR narrative guidance (the "five W's"):</p>
+  <table class="narrative">
+    <tr><th>Who</th><td>[Fictional Bank] is filing this report regarding the account activity of J. Rivera
+      (fictional customer), account #XXXXXX1234, a business checking account opened 14 months prior to
+      the activity described, associated with a retail convenience store.</td></tr>
+    <tr><th>What</th><td>Over a 9-business-day period, the customer conducted six cash deposits totaling
+      $54,900, individually ranging from $8,700 to $9,600, each below the $10,000 CTR threshold, across
+      three separate branch locations. Two business days after the final deposit, the customer initiated
+      an outbound international wire transfer of $52,000, stated purpose "business services," with no
+      supporting documentation provided despite a request from branch staff.</td></tr>
+    <tr><th>When</th><td>Deposits occurred across a 9-business-day window; the outbound wire followed two
+      business days after the final deposit.</td></tr>
+    <tr><th>Where</th><td>Deposits were made at three separate branch locations of the filing institution;
+      the outbound wire was directed to an account at a foreign bank in a jurisdiction subject to elevated
+      AML monitoring.</td></tr>
+    <tr><th>Why</th><td>The deposit pattern, individually below the CTR threshold and deliberately
+      distributed across branches, is consistent with structuring intended to avoid CTR filing. The
+      subsequent rapid, undocumented outbound wire to a high-risk jurisdiction, inconsistent with the
+      customer's stated business purpose and unsupported despite a documentation request, is consistent
+      with layering activity intended to move funds out of the banking system.</td></tr>
+  </table>
+
+  <div class="reflection-box">
+    <strong>My takeaway:</strong> <em>[Draft still in progress &mdash; written in my own words once finalized.]</em>
+  </div>
+
+  <p class="source-list">
+    Sources: FFIEC BSA/AML Examination Manual, Appendix F (bsaaml.ffiec.gov) &middot;
+    FinCEN SAR Narrative Completion Guidance (fincen.gov)
+  </p>
+</div>
+
+<div class="section">
+  <span class="tag">KYC</span><span class="tag">CDD/EDD</span><span class="tag">Risk Rating</span>
+  <h2>2. KYC/CDD Risk Assessment Walkthrough</h2>
+
+  <div class="disclaimer">
+    <strong>Hypothetical practice exercise</strong>
+    A fictional onboarding scenario built to practice risk-based customer due diligence, modeled on the
+    FFIEC's actual CDD framework. No real customer or institution is described.
+  </div>
+
+  <h3>Scenario</h3>
+  <p>
+    "Meridian Import Trading LLC" (made up) wants to open a commercial checking account. They import
+    consumer electronics components from three overseas suppliers and resell them to retailers here in
+    the US. One beneficial owner, a US citizen, nothing on the initial watchlist or adverse-media screen.
+    They expect $40,000&ndash;$120,000 a month coming in as wires from the suppliers, and ACH payments
+    going back out to their US retail customers.
+  </p>
+
+  <h3>What I Looked At</h3>
+  <ul class="redflags">
+    <li><strong>Business type:</strong> import/export trade &mdash; FFIEC flags this category for closer review given
+      trade-based laundering typologies (over/under-invoicing, phantom shipments).</li>
+    <li><strong>Geography:</strong> multiple overseas supplier jurisdictions, each with its own AML risk rating.</li>
+    <li><strong>Transaction volume vs. business size:</strong> $40K&ndash;$120K/month is plausible but wide-ranging.</li>
+    <li><strong>Beneficial ownership:</strong> single owner, clean screening &mdash; narrows rather than widens risk.</li>
+    <li><strong>Cash intensity:</strong> low &mdash; wire/ACH-based, removing structuring as a live risk category.</li>
+  </ul>
+
+  <h3>Where This Lands</h3>
+  <p>
+    FFIEC gives you three tiers: simplified, standard, and enhanced. This one isn't a shell company, isn't
+    cash-heavy, ownership is clean, and the business model explains the money moving through it. But it's
+    also cross-border trade with multiple supplier countries, the profile FFIEC calls out as needing more
+    than a rubber stamp.
+  </p>
+  <p><strong>So: standard due diligence, with the supplier jurisdictions getting closer attention</strong>,
+     not the full enhanced tier.</p>
+
+  <h3>What that actually means day to day</h3>
+  <ul class="redflags">
+    <li>Identity verification and beneficial ownership certification at onboarding.</li>
+    <li>Documented understanding of expected transaction types, sizes, and counterparties, recorded at
+      onboarding as the baseline profile.</li>
+    <li>Ongoing monitoring calibrated to that profile &mdash; new supplier wires, off-profile amounts, or a
+      shift toward cash would each be a deviation worth reviewing.</li>
+    <li>Standard-cadence re-screening of the beneficial owner and named counterparties.</li>
+    <li>A documented trigger for escalation to EDD if actual activity materially diverges from the stated
+      profile.</li>
+  </ul>
+
+  <div class="reflection-box">
+    <strong>My takeaway:</strong> <em>[Draft still in progress &mdash; written in my own words once finalized.]</em>
+  </div>
+
+  <p class="source-list">Source: FFIEC BSA/AML Examination Manual &mdash; Customer Due Diligence (bsaaml.ffiec.gov)</p>
+</div>
+
+<div class="section">
+  <span class="tag">Regulatory Research</span><span class="tag">FinCEN Advisory</span>
+  <h2>3. Regulatory Research: FinCEN Advisory FIN-2026-A002</h2>
+
+  <div class="disclaimer">
+    <strong>What this is</strong>
+    A genuine reading and analysis of a real, current FinCEN advisory, written to demonstrate reading
+    primary regulatory sources directly. Not tied to any real institution's actual SAR filings.
+  </div>
+
+  <h3>The Advisory</h3>
+  <p>
+    FinCEN put this one out on June 5, 2026, jointly with the federal banking agencies, and it's about
+    illicit activity tied to hiring people who aren't authorized to work in the US, plus the ITIN-related
+    due diligence questions that come with it. The number that got my attention: over <strong>$2.5
+    billion</strong> in related SARs filed in 2025 alone.
+  </p>
+
+  <h3>How it actually works</h3>
+  <p>
+    Two mechanisms do most of the work here. One is straightforward identity theft, using someone else's
+    real Social Security Number so a worker looks authorized on paper. The other is payroll fraud, where
+    how someone gets paid is structured specifically to hide that the employment relationship exists at
+    all. Often there's a labor broker running the whole thing through a shell company acting as an
+    unregistered money services business.
+  </p>
+
+  <h3>18 red flags, organized two ways</h3>
+  <ul class="redflags">
+    <li>Mismatches or irregularities involving Social Security Numbers</li>
+    <li>Use of ITINs or non-US passports in employment contexts flagged as high-risk for this typology</li>
+    <li>Unusually large or repetitive cash withdrawals or check-cashing activity</li>
+    <li>Payroll activity inconsistent with the customer's known business profile</li>
+    <li>Limited or absent payroll tax activity relative to reported payroll volume</li>
+    <li>Shell-company characteristics on the paying or receiving entity</li>
+    <li>Use of Commercial Mail Receiving Agencies in place of a genuine business address</li>
+  </ul>
+  <p>
+    FinCEN is careful to say <strong>no single indicator means anything by itself</strong> &mdash; the
+    same instruction that shows up in FFIEC's general red-flag guidance too.
+  </p>
+
+  <h3>The detail I almost skipped past</h3>
+  <p>
+    Institutions filing on this typology are asked to put the term "FINANCIALINTEGRITY-2026-A002" in SAR
+    field 2 and in the narrative itself &mdash; the mechanism that lets FinCEN roll up individual filings
+    into a national picture of how big this typology actually is.
+  </p>
+
+  <h3>What I'd take from this into the job</h3>
+  <p>
+    A lot of these 18 indicators show up in account files and periodic reviews, not just transaction
+    alerts, making this as much a KYC-file-quality problem as a transaction-pattern problem. The "no single
+    indicator is dispositive" instruction is a reminder not to over-alert on something like ITIN use by
+    itself. And the SAR-tagging convention is a small, checkable thing that would genuinely weaken an
+    otherwise solid filing if forgotten.
+  </p>
+
+  <div class="reflection-box">
+    <strong>My takeaway:</strong> <em>[Draft still in progress &mdash; written in my own words once finalized.]</em>
+  </div>
+
+  <p class="source-list">
+    Sources: FinCEN Advisory FIN-2026-A002, June 5 2026 (fincen.gov) &middot; U.S. Department of the Treasury
+    press release &middot; Mayer Brown and Perkins Coie legal summaries
+  </p>
+</div>
+
+<div class="section">
+  <h2>4. Resume</h2>
+  <h3>Professional Summary</h3>
+  <p>
+    Compliance professional pursuing a career in Anti-Money Laundering (AML), BSA, and financial crimes,
+    with a long-term goal of becoming a Chief Compliance Officer. Background in regulated compliance
+    documentation and audit readiness under federal oversight (FFL transfer compliance, NetSuite
+    transaction audits) directly parallels the documentation discipline, audit trails, and escalation
+    judgment required in AML/BSA analyst work. Currently pursuing the CAMS certification to formalize this
+    transition.
+  </p>
+
+  <h3>Compliance Associate II &mdash; Palmetto State Armory LLC, West Columbia, SC (Aug 2025 &ndash; Mar 2026)</h3>
+  <ul class="redflags">
+    <li>Conducted detailed audits of transactional, inventory, and customer records within NetSuite to
+      identify discrepancies, missing information, or potential compliance and operational risks</li>
+    <li>Managed compliance documentation and approvals associated with regulated item transfers, including
+      FFL-related records, ensuring proper authorization, traceability, and audit readiness</li>
+    <li>Applied consistent judgment when interpreting compliance and operational standards, escalating
+      complex or high-risk cases as needed</li>
+    <li>Collaborated cross-functionally with operations, legal, inventory, and management teams to resolve
+      compliance issues and transaction discrepancies</li>
+    <li>Role ended in a company-wide layoff (March 2026)</li>
+  </ul>
+
+  <h3>Support Specialist (Employee Experience &amp; Systems) &mdash; Conduent, Charlotte, NC (Jul 2023 &ndash; Jun 2025)</h3>
+  <ul class="redflags">
+    <li>Supported 20+ agents by resolving system and people-based escalations</li>
+    <li>Tracked client satisfaction trends and reported patterns using Salesforce and Excel</li>
+    <li>Provided real-time coaching and resolved DSAT cases, functioning as a frontline employee relations contact</li>
+  </ul>
+
+  <h3>Team Lead &ndash; Operations &amp; Workforce Coordination &mdash; General Motors Service Parts Operations, Charlotte, NC (Jan 2020 &ndash; Jun 2023)</h3>
+  <ul class="redflags">
+    <li>Managed daily operations and employee scheduling for outbound logistics</li>
+    <li>Supported onboarding and training of new team members, introducing safety protocols and process documentation</li>
+    <li>Maintained quality assurance standards and performance reporting using Excel</li>
+  </ul>
+
+  <h3>Education</h3>
+  <p>
+    PhD in Human Resources Management (in progress), National University, San Diego, CA (Aug 2025&ndash;Present)<br>
+    M.S. General Psychology, Grand Canyon University, Phoenix, AZ (Jan 2024&ndash;Apr 2025)<br>
+    Liberal Arts &amp; Sciences (Bachelor's), University of North Carolina at Charlotte (Aug 2021)
+  </p>
+
+  <h3>Certifications</h3>
+  <p>CAMS (Certified Anti-Money Laundering Specialist) &mdash; ACAMS, planned, not yet started</p>
+</div>
+
+</body>
+</html>
